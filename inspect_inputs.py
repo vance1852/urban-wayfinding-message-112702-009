@@ -18,6 +18,7 @@ def inspect():
     calls = lines('calls.ndjson')
     inside = [r for r in calls[1:6] if r['op'] == 'request']
     assert {r['site'] for r in inside} == {calls[0]['site']}
+    assert next(i for i,r in enumerate(calls) if r['op'] == 'finish_play' and r['id'] == 'p2') > next(i for i,r in enumerate(calls) if r['op'] == 'receive_locale' and r['locale'] == 'zh')
     assert (ROOT / 'catalogs/en-2.notice').is_file() and (ROOT / 'catalogs/zh-2.notice').is_file()
     profile = next(r for r in read('inventory.json') if r['id'] == calls[0]['site'])
     assert calls[0]['message'] in read('contracts.json')['published'][profile['contract']]

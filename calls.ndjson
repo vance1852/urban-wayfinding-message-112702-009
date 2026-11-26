@@ -5,4 +5,5 @@
 {"op": "finish_play", "site": "C-8", "id": "p1"}
 {"op": "receive_locale", "site": "C-8", "package": 2, "locale": "zh"}
 {"op": "request", "id": "p3", "site": "C-8", "message": "detour", "params": {"minutes": 2, "direction": "east"}}
+{"op": "finish_play", "site": "C-8", "id": "p2"}
 {"op": "request", "id": "p4", "site": "C-10", "message": "temporary", "params": {"minutes": 8, "direction": "west"}}
