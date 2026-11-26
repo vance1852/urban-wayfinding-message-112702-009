@@ -1,0 +1,6 @@
+catalog south locale en version 2
+message temporary(minutes:int, direction:Direction)
+route full = plural(minutes,one:"Allow {minutes} minute",other:"Allow {minutes} minutes")
+heading full = select(direction,east:"East entrance",other:"West entrance")
+end
+redirect detour -> temporary

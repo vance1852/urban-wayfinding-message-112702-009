@@ -1,0 +1,8 @@
+{"op": "request", "id": "p1", "site": "C-8", "message": "detour", "params": {"minutes": 1, "direction": "east"}}
+{"op": "begin_install", "site": "C-8", "package": 2}
+{"op": "receive_locale", "site": "C-8", "package": 2, "locale": "en"}
+{"op": "request", "id": "p2", "site": "C-8", "message": "detour", "params": {"minutes": 12, "direction": "west"}}
+{"op": "finish_play", "site": "C-8", "id": "p1"}
+{"op": "receive_locale", "site": "C-8", "package": 2, "locale": "zh"}
+{"op": "request", "id": "p3", "site": "C-8", "message": "detour", "params": {"minutes": 2, "direction": "east"}}
+{"op": "request", "id": "p4", "site": "C-10", "message": "temporary", "params": {"minutes": 8, "direction": "west"}}

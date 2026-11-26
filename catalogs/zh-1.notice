@@ -1,0 +1,15 @@
+catalog south locale zh version 1
+message detour(minutes:int, direction:Direction)
+route full = "绕行 {minutes} 分钟"
+route compact = "绕行{minutes}分"
+route voice = "请绕行|预计{minutes}分钟"
+heading full = call heading(direction)
+heading compact = call heading(direction)
+heading voice = call heading(direction)
+access full = "坡道可用"
+access compact = "走坡道"
+access voice = "无障碍通道开放"
+end
+phrase heading(direction:Direction)
+heading full = select(direction,east:"向东",other:"向西")
+end

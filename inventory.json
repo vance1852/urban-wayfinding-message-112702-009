@@ -1,0 +1,27 @@
+[
+  {
+    "id": "C-8",
+    "contract": "A0",
+    "device": "screen",
+    "locale": "en",
+    "columns": 9,
+    "lines": 3,
+    "package": 1
+  },
+  {
+    "id": "C-9",
+    "contract": "A0",
+    "device": "voice",
+    "locale": "zh",
+    "package": 1
+  },
+  {
+    "id": "C-10",
+    "contract": "A1",
+    "device": "screen",
+    "locale": "en",
+    "columns": 24,
+    "lines": 3,
+    "package": null
+  }
+]

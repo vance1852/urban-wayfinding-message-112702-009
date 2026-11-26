@@ -1,0 +1,53 @@
+{
+  "regions": {
+    "south": {
+      "resolutions": {
+        "zh": [],
+        "en": [
+          "zh"
+        ]
+      }
+    }
+  },
+  "groups": {
+    "detour": [
+      "route",
+      "heading",
+      "access"
+    ],
+    "temporary": [
+      "route",
+      "heading",
+      "access"
+    ]
+  },
+  "selectors": {
+    "en": {
+      "one": [
+        1
+      ],
+      "other": "remaining"
+    },
+    "zh": {
+      "other": "all"
+    },
+    "Direction": [
+      "east",
+      "west"
+    ]
+  },
+  "published": {
+    "A0": {
+      "detour": {
+        "minutes": "int",
+        "direction": "Direction"
+      }
+    },
+    "A1": {
+      "temporary": {
+        "minutes": "int",
+        "direction": "Direction"
+      }
+    }
+  }
+}

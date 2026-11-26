@@ -1,0 +1,12 @@
+catalog south locale en version 1
+message detour(minutes:int, direction:Direction)
+route full = plural(minutes,one:"{minutes} minute",other:"{minutes} minutes")
+route compact = "{minutes} min"
+route voice = "Use the detour|{minutes} minutes"
+heading full = select(direction,east:"East",other:"West")
+heading compact = select(direction,east:"E",other:"W")
+heading voice = select(direction,east:"East",other:"West")
+access full = "Ramp open"
+access compact = "Ramp"
+access voice = "Accessible ramp open"
+end

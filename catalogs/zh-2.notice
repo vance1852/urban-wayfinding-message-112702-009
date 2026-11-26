@@ -1,0 +1,16 @@
+catalog south locale zh version 2
+message temporary(minutes:int, direction:Direction)
+route full = "临时绕行约{minutes}分钟"
+route compact = "绕行{minutes}分"
+route voice = "请改道|全程约{minutes}分钟"
+heading full = call heading(direction)
+heading compact = call heading(direction)
+heading voice = call heading(direction)
+access full = "无障碍入口开放"
+access compact = "轮椅坡道"
+access voice = "可从无障碍入口通行"
+end
+redirect detour -> temporary
+phrase heading(direction:Direction)
+heading full = select(direction,east:"向东",other:"向西")
+end
