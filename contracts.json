@@ -36,6 +36,12 @@
       "west"
     ]
   },
+  "parameter_ranges": {
+    "minutes": [
+      0,
+      99
+    ]
+  },
   "published": {
     "A0": {
       "detour": {
